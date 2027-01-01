@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/system-of-record.schema.json",
+  "title": "system-of-record",
+  "type": "object",
+  "properties": {
+    "system_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "name": {
+      "type": "string",
+      "description": "System name."
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Vendor."
+    },
+    "owner": {
+      "type": "string",
+      "description": "System owner."
+    },
+    "data_classification": {
+      "type": "string",
+      "description": "Highest classification held."
+    },
+    "agent_access_path": {
+      "type": "string",
+      "description": "API, MCP server, database, or file."
+    }
+  },
+  "required": [
+    "system_id",
+    "name",
+    "data_classification"
+  ],
+  "additionalProperties": true
+}

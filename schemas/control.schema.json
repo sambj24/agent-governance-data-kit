@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/control.schema.json",
+  "title": "control",
+  "type": "object",
+  "properties": {
+    "control_id": {
+      "type": "string",
+      "description": "AG-01 to AG-14 or local ID."
+    },
+    "family": {
+      "type": "string",
+      "description": "Taxonomy ID from control-families."
+    },
+    "statement": {
+      "type": "string",
+      "description": "Control statement in plain words."
+    },
+    "evidence_types": {
+      "type": "array",
+      "description": "Taxonomy IDs from evidence-types.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "test_method": {
+      "type": "string",
+      "description": "How the control is tested."
+    }
+  },
+  "required": [
+    "control_id",
+    "family",
+    "statement",
+    "evidence_types"
+  ],
+  "additionalProperties": true
+}

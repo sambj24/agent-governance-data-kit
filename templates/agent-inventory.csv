@@ -1,0 +1,1 @@
+agent_id,name,agent_type,autonomy_level,owner,business_unit_id,purpose,environment,risk_tier,human_gate_type,logging_enabled,audit_log_retention_days,approval_record_id,last_recertified,kill_switch_tested

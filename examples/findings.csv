@@ -1,0 +1,4 @@
+finding_id,agent_id,control_id,severity,description,owner,due_date,status
+FND-001,AGT-002,AG-01,SEV-HIGH,No named owner for prior-auth-helper.,UM Lead,2027-01-15,open
+FND-002,AGT-002,AG-05,SEV-CRITICAL,Submits prior auth with no human gate and logging off.,UM Lead,2027-01-08,open
+FND-003,AGT-003,AG-04,SEV-MEDIUM,draft_reply tool has no named scope.,Devon Alvarez,2027-02-01,open

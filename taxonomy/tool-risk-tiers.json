@@ -1,0 +1,53 @@
+{
+  "taxonomy": "tool-risk-tiers",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "TRT-1",
+      "name": "Read, low sensitivity",
+      "definition": "Reads public or internal data. No writes.",
+      "examples": [
+        "Read internal FAQ"
+      ],
+      "guidance": "Standard logging."
+    },
+    {
+      "id": "TRT-2",
+      "name": "Read, sensitive",
+      "definition": "Reads PHI, PII, or confidential data.",
+      "examples": [
+        "Read claim document"
+      ],
+      "guidance": "Named scope, access logs, recertify."
+    },
+    {
+      "id": "TRT-3",
+      "name": "Write, reversible",
+      "definition": "Writes drafts or records a human can undo.",
+      "examples": [
+        "Draft claim record"
+      ],
+      "guidance": "Human gate or sampling review."
+    },
+    {
+      "id": "TRT-4",
+      "name": "Write, member affecting",
+      "definition": "Sends, submits, pays, deletes, or changes a record of consequence.",
+      "examples": [
+        "Submit claim",
+        "Send member letter"
+      ],
+      "guidance": "Human approval for each action. Kill switch tested."
+    },
+    {
+      "id": "TRT-5",
+      "name": "Admin or destructive",
+      "definition": "Changes access, config, or deletes at scale.",
+      "examples": [
+        "Grant role",
+        "Purge records"
+      ],
+      "guidance": "Rare for agents. Separate approval and short lived credentials."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "taxonomy": "human-gate-types",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "GATE-EACH",
+      "name": "Approve each action",
+      "definition": "Human approves every write or send before it happens.",
+      "examples": [
+        "Submit claim approval"
+      ],
+      "guidance": "Default for TRT-4 tools."
+    },
+    {
+      "id": "GATE-BATCH",
+      "name": "Approve the batch",
+      "definition": "Human reviews a set of agent actions as one decision.",
+      "examples": [
+        "Approve 50 draft letters"
+      ],
+      "guidance": "Set a batch size limit and a reject path."
+    },
+    {
+      "id": "GATE-SAMPLE",
+      "name": "Sample review",
+      "definition": "Agent acts. Humans review a set sample and all exceptions.",
+      "examples": [
+        "Review 10 percent of triage decisions"
+      ],
+      "guidance": "Define sample rate and what stops the agent."
+    },
+    {
+      "id": "GATE-EXCEPTION",
+      "name": "Exception only",
+      "definition": "Agent acts inside bounds. Out of bounds cases route to a human.",
+      "examples": [
+        "Low confidence goes to queue"
+      ],
+      "guidance": "Bounds must be written and tested."
+    },
+    {
+      "id": "GATE-NONE",
+      "name": "No gate",
+      "definition": "No human in the loop.",
+      "examples": [
+        "Read only FAQ bot"
+      ],
+      "guidance": "Only for read only, low sensitivity work."
+    }
+  ]
+}

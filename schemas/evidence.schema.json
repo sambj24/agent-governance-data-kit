@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/evidence.schema.json",
+  "title": "evidence",
+  "type": "object",
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "control_id": {
+      "type": "string",
+      "description": "Control it supports."
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent it covers, if specific."
+    },
+    "evidence_type": {
+      "type": "string",
+      "description": "Taxonomy ID from evidence-types."
+    },
+    "location": {
+      "type": "string",
+      "description": "Link or path where it lives."
+    },
+    "collected_date": {
+      "type": "string",
+      "description": "Date collected."
+    },
+    "expiry_date": {
+      "type": "string",
+      "description": "Date it goes stale."
+    },
+    "collector": {
+      "type": "string",
+      "description": "Who collected it."
+    }
+  },
+  "required": [
+    "evidence_id",
+    "control_id",
+    "evidence_type",
+    "location",
+    "collected_date"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,7 @@
+pattern_or_keyword,classification,action,notes
+"diagnosis, claim, clinical, patient, member health",DC-PHI,Require BAA and minimum necessary review,Confirm with privacy team
+"ssn, date of birth, member id, email, phone",DC-PII,Mask in logs and prompts,Combination raises sensitivity
+"card number, cvv, pan",DC-PCI,"Tokenize, agents never see raw values",Stop and escalate if found in prompts
+"salary, pricing, forecast",DC-CONFIDENTIAL,Named scopes and logging,Business owner approves
+"password, secret, private key",DC-RESTRICTED,"Remove from agent reach, rotate",Treat as finding SEV-HIGH or above
+"public, published, marketing",DC-PUBLIC,Accuracy review only,Confirm approval to publish

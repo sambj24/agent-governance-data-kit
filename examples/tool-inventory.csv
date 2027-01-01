@@ -1,0 +1,7 @@
+tool_id,agent_id,name,scope,access,risk_tier,system_of_record_id
+TOOL-001,AGT-001,read_claim_document,claims:read,read,TRT-2,SYS-CLAIMS
+TOOL-002,AGT-001,draft_claim_record,claims:draft,write,TRT-3,SYS-CLAIMS
+TOOL-003,AGT-001,submit_claim,claims:submit,write,TRT-4,SYS-CLAIMS
+TOOL-004,AGT-002,read_clinical_notes,clinical:read,read,TRT-2,SYS-EHR
+TOOL-005,AGT-002,submit_prior_auth,priorauth:submit,write,TRT-4,SYS-PAYER
+TOOL-006,AGT-003,draft_reply,,write,TRT-3,SYS-CRM

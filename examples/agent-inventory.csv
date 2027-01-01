@@ -1,0 +1,4 @@
+agent_id,name,agent_type,autonomy_level,owner,business_unit_id,purpose,environment,risk_tier,human_gate_type,logging_enabled,audit_log_retention_days,approval_record_id,last_recertified,kill_switch_tested
+AGT-001,claims-intake-assistant,AGT-WORKFLOW,AUT-2,"Maria Chen, Revenue Cycle Systems",BU-REV,"Reads claim documents, extracts fields, drafts a claim record for human approval.",production,high,GATE-EACH,true,365,APR-2026-114,2026-12-15,2026-12-10
+AGT-002,prior-auth-helper,AGT-WORKFLOW,AUT-3,,BU-UM,Gathers clinical notes and submits prior authorization requests.,production,high,GATE-NONE,false,0,APR-2026-087,2026-12-20,
+AGT-003,support-ticket-triage,AGT-COPILOT,AUT-1,"Devon Alvarez, Member Support",BU-SUP,Sorts support tickets and drafts replies.,pilot,medium,GATE-EACH,true,180,,2026-08-01,

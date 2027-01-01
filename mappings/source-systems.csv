@@ -1,0 +1,13 @@
+source_system,source_field,canonical_entity,canonical_field,notes
+ServiceNow,u_agent_name / cmdb_ci,agent,name,CMDB class decides if it is an agent or an app
+ServiceNow,assigned_to,agent,owner,"Resolve to person, not group"
+Jira,customfield_agent,agent,name,Use for findings and fix tracking
+Jira,priority,finding,severity,Map priority to SEV taxonomy with client
+Okta / Entra,app label,agent,name,"Service accounts are agent identities, AG-03"
+Okta / Entra,group / scope,tool,scope,"Scopes prove least privilege, AG-04"
+AWS,iam role,tool,scope,"Role policy is evidence, export it"
+AWS,cloudtrail,evidence,location,Log sample for AG-07
+GitHub,repo / prompt file,prompt,version,Commit hash is the version
+GitHub,dependabot alert,finding,description,Security findings join the same register
+HRIS,employee / manager,stakeholder,name,Owner must be a current employee
+CMDB,ci owner,system-of-record,owner,System owner confirms agent access path

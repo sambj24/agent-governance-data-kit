@@ -1,0 +1,68 @@
+{
+  "taxonomy": "control-families",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "CF-GOVERN",
+      "name": "Governance and ownership",
+      "definition": "Owner, approval, risk acceptance. Controls AG-01, AG-02.",
+      "examples": [
+        "AG-01",
+        "AG-02"
+      ],
+      "guidance": "Start every engagement here."
+    },
+    {
+      "id": "CF-IDENTITY",
+      "name": "Identity and access",
+      "definition": "Agent identity, least privilege scopes, recertification. AG-03, AG-04, AG-12.",
+      "examples": [
+        "AG-03",
+        "AG-04",
+        "AG-12"
+      ],
+      "guidance": "Where most audit findings land."
+    },
+    {
+      "id": "CF-DATA",
+      "name": "Data protection",
+      "definition": "PHI and PII boundaries, vendor and model inventory. AG-06, AG-08.",
+      "examples": [
+        "AG-06",
+        "AG-08"
+      ],
+      "guidance": "BAA status decides what can move."
+    },
+    {
+      "id": "CF-OVERSIGHT",
+      "name": "Human oversight",
+      "definition": "Gates for write actions, output review. AG-05, AG-10.",
+      "examples": [
+        "AG-05",
+        "AG-10"
+      ],
+      "guidance": "Match gate type to tool risk tier."
+    },
+    {
+      "id": "CF-ASSURANCE",
+      "name": "Logging and testing",
+      "definition": "Audit trail, prompt and input handling. AG-07, AG-09.",
+      "examples": [
+        "AG-07",
+        "AG-09"
+      ],
+      "guidance": "If you cannot reconstruct it, you cannot defend it."
+    },
+    {
+      "id": "CF-RESPONSE",
+      "name": "Change and response",
+      "definition": "Change control, incident response, kill switch. AG-11, AG-13, AG-14.",
+      "examples": [
+        "AG-11",
+        "AG-13",
+        "AG-14"
+      ],
+      "guidance": "Test the kill switch, do not just document it."
+    }
+  ]
+}

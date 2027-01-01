@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/tool.schema.json",
+  "title": "tool",
+  "type": "object",
+  "properties": {
+    "tool_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent that can call it."
+    },
+    "name": {
+      "type": "string",
+      "description": "Tool name as configured."
+    },
+    "scope": {
+      "type": "string",
+      "description": "Named permission scope."
+    },
+    "access": {
+      "type": "string",
+      "description": "read or write."
+    },
+    "risk_tier": {
+      "type": "string",
+      "description": "Taxonomy ID from tool-risk-tiers."
+    },
+    "system_of_record_id": {
+      "type": "string",
+      "description": "System the tool acts on."
+    }
+  },
+  "required": [
+    "tool_id",
+    "agent_id",
+    "name",
+    "scope",
+    "access",
+    "risk_tier"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/prompt.schema.json",
+  "title": "prompt",
+  "type": "object",
+  "properties": {
+    "prompt_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent that uses it."
+    },
+    "version": {
+      "type": "string",
+      "description": "Prompt version or hash."
+    },
+    "owner": {
+      "type": "string",
+      "description": "Prompt owner."
+    },
+    "last_reviewed": {
+      "type": "string",
+      "description": "Last security review date."
+    },
+    "contains_phi_examples": {
+      "type": "boolean",
+      "description": "Whether examples in the prompt include PHI."
+    }
+  },
+  "required": [
+    "prompt_id",
+    "agent_id",
+    "version"
+  ],
+  "additionalProperties": true
+}

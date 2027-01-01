@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/data-element.schema.json",
+  "title": "data-element",
+  "type": "object",
+  "properties": {
+    "element_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "name": {
+      "type": "string",
+      "description": "Field or element name."
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Source system ID."
+    },
+    "classification": {
+      "type": "string",
+      "description": "Taxonomy ID from data-classifications."
+    },
+    "definition": {
+      "type": "string",
+      "description": "Plain meaning of the element."
+    },
+    "example_format": {
+      "type": "string",
+      "description": "Format example with fake data only."
+    },
+    "agent_access": {
+      "type": "string",
+      "description": "Which agents read or write it."
+    },
+    "masking_rule": {
+      "type": "string",
+      "description": "How it is masked in logs and prompts."
+    }
+  },
+  "required": [
+    "element_id",
+    "name",
+    "source_id",
+    "classification",
+    "definition"
+  ],
+  "additionalProperties": true
+}

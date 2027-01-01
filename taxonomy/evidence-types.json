@@ -1,0 +1,78 @@
+{
+  "taxonomy": "evidence-types",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "EV-APPROVAL",
+      "name": "Approval record",
+      "definition": "Dated sign off with approver, scope, and conditions.",
+      "examples": [
+        "APR-2026-114"
+      ],
+      "guidance": "One per agent per production scope."
+    },
+    {
+      "id": "EV-INVENTORY",
+      "name": "Inventory record",
+      "definition": "Current list of agents, owners, tools, and data.",
+      "examples": [
+        "Agent inventory export"
+      ],
+      "guidance": "Review on a schedule, keep dated copies."
+    },
+    {
+      "id": "EV-LOG",
+      "name": "Audit log sample",
+      "definition": "Tool calls, data accessed, decisions, approvals.",
+      "examples": [
+        "30 day log extract"
+      ],
+      "guidance": "Retention must match audit needs."
+    },
+    {
+      "id": "EV-CONFIG",
+      "name": "Configuration proof",
+      "definition": "Gate, scope, logging, or retention settings as configured.",
+      "examples": [
+        "Gate config screenshot or export"
+      ],
+      "guidance": "Exports beat screenshots where you can get them."
+    },
+    {
+      "id": "EV-TEST",
+      "name": "Test record",
+      "definition": "Test cases and results, including injection and kill switch tests.",
+      "examples": [
+        "Prompt injection test run"
+      ],
+      "guidance": "Date it. Retest after model or prompt change."
+    },
+    {
+      "id": "EV-CONTRACT",
+      "name": "Contract record",
+      "definition": "BAA, data terms, subprocessor list, review date.",
+      "examples": [
+        "Signed BAA"
+      ],
+      "guidance": "No PHI to a vendor without this."
+    },
+    {
+      "id": "EV-RECERT",
+      "name": "Recertification record",
+      "definition": "Owner confirms access still needed, with changes made.",
+      "examples": [
+        "90 day recertification"
+      ],
+      "guidance": "Stale recertification is a finding, not a delay."
+    },
+    {
+      "id": "EV-INCIDENT",
+      "name": "Incident record",
+      "definition": "IR plan section, tabletop record, contact list.",
+      "examples": [
+        "Agent tabletop notes"
+      ],
+      "guidance": "Name agent scenarios, not generic IR."
+    }
+  ]
+}

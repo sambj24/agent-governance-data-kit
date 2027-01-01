@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/engagement.schema.json",
+  "title": "engagement",
+  "type": "object",
+  "properties": {
+    "engagement_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "org_id": {
+      "type": "string",
+      "description": "Client organization ID."
+    },
+    "sponsor": {
+      "type": "string",
+      "description": "Executive sponsor."
+    },
+    "scope": {
+      "type": "string",
+      "description": "Agents, units, and systems in scope."
+    },
+    "start_date": {
+      "type": "string",
+      "description": "Start date."
+    },
+    "end_date": {
+      "type": "string",
+      "description": "Planned end date."
+    },
+    "deliverables": {
+      "type": "array",
+      "description": "Agreed deliverables.",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "engagement_id",
+    "org_id",
+    "sponsor",
+    "scope",
+    "start_date"
+  ],
+  "additionalProperties": true
+}

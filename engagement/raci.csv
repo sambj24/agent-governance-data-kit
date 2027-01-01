@@ -1,0 +1,8 @@
+activity,sponsor,agent_owner,security,compliance,consultant
+Scope and deadlines,A,C,C,C,R
+Agent inventory,I,R,C,I,R
+Data classification,I,C,C,A,R
+Control scoring,I,C,R,A,R
+Risk acceptance,A,C,C,C,I
+Evidence collection,I,R,C,C,R
+Remediation fixes,I,R,C,I,C

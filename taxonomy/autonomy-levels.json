@@ -1,0 +1,51 @@
+{
+  "taxonomy": "autonomy-levels",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "AUT-0",
+      "name": "Suggest only",
+      "definition": "Agent proposes. Human does every action.",
+      "examples": [
+        "Draft reply"
+      ],
+      "guidance": "Gate: human does the write."
+    },
+    {
+      "id": "AUT-1",
+      "name": "Draft and queue",
+      "definition": "Agent prepares records or messages. Human approves each one before it counts.",
+      "examples": [
+        "Draft claim record"
+      ],
+      "guidance": "Gate: approve each item."
+    },
+    {
+      "id": "AUT-2",
+      "name": "Act with approval",
+      "definition": "Agent acts after a human approves the specific action.",
+      "examples": [
+        "Submit claim after approval"
+      ],
+      "guidance": "Gate: approve each write."
+    },
+    {
+      "id": "AUT-3",
+      "name": "Act within bounds",
+      "definition": "Agent acts alone inside set limits. Humans review samples and exceptions.",
+      "examples": [
+        "Auto-sort tickets under a confidence score"
+      ],
+      "guidance": "Gate: sampling plus exception queue."
+    },
+    {
+      "id": "AUT-4",
+      "name": "Act and report",
+      "definition": "Agent acts alone and reports after. Humans review logs and outcomes.",
+      "examples": [
+        "Nightly data cleanup"
+      ],
+      "guidance": "Only for low impact, reversible work. Kill switch required."
+    }
+  ]
+}

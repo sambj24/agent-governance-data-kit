@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/finding.schema.json",
+  "title": "finding",
+  "type": "object",
+  "properties": {
+    "finding_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent affected."
+    },
+    "control_id": {
+      "type": "string",
+      "description": "Control that failed."
+    },
+    "severity": {
+      "type": "string",
+      "description": "Taxonomy ID from finding-severity."
+    },
+    "description": {
+      "type": "string",
+      "description": "What is wrong, with facts."
+    },
+    "owner": {
+      "type": "string",
+      "description": "Fix owner."
+    },
+    "due_date": {
+      "type": "string",
+      "description": "Fix due date."
+    },
+    "status": {
+      "type": "string",
+      "description": "open, in progress, closed, or accepted."
+    }
+  },
+  "required": [
+    "finding_id",
+    "control_id",
+    "severity",
+    "description",
+    "owner",
+    "status"
+  ],
+  "additionalProperties": true
+}

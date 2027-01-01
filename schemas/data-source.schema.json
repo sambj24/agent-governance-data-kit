@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/data-source.schema.json",
+  "title": "data-source",
+  "type": "object",
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "name": {
+      "type": "string",
+      "description": "System or dataset name."
+    },
+    "owner": {
+      "type": "string",
+      "description": "Data owner."
+    },
+    "classification": {
+      "type": "string",
+      "description": "Highest taxonomy ID from data-classifications."
+    },
+    "location": {
+      "type": "string",
+      "description": "Where data lives."
+    },
+    "retention": {
+      "type": "string",
+      "description": "Retention rule."
+    }
+  },
+  "required": [
+    "source_id",
+    "name",
+    "classification"
+  ],
+  "additionalProperties": true
+}

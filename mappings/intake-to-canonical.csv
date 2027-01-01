@@ -1,0 +1,11 @@
+intake_column,canonical_entity,canonical_field,transform,notes
+Agent Name,agent,name,trim,Keep the name users know
+Owner,agent,owner,trim,"Person plus team, no shared mailboxes"
+What does it do,agent,purpose,trim,One or two sentences
+PHI? Y/N,data-element,classification,Y maps to DC-PHI,Confirm with data owner
+Tools it uses,tool,name,split on semicolon,One row per tool after split
+Can it send or submit,tool,access,yes maps to write,Then set risk tier
+Human approves?,agent,human_gate_type,map to GATE taxonomy,"Ask which gate type, not just yes or no"
+Model / vendor,model,provider,split on slash,Version goes to model_name
+BAA signed?,model,baa_signed,Y/N to boolean,"Verify in contracts, not by memory"
+Last reviewed,agent,last_recertified,parse date YYYY-MM-DD,Flag if older than 90 days

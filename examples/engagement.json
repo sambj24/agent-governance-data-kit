@@ -1,0 +1,14 @@
+{
+  "engagement_id": "ENG-2027-001",
+  "org_id": "ORG-NORTHBRIDGE",
+  "sponsor": "Chief Operating Officer, Northbridge Health (fictional)",
+  "scope": "Three agents in Revenue Cycle, Utilization Management, and Member Support",
+  "start_date": "2027-01-05",
+  "end_date": "2027-01-16",
+  "deliverables": [
+    "Agent inventory",
+    "Control gap report",
+    "Evidence register",
+    "Remediation plan"
+  ]
+}

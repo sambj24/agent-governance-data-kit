@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/risk-acceptance.schema.json",
+  "title": "risk-acceptance",
+  "type": "object",
+  "properties": {
+    "acceptance_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "finding_id": {
+      "type": "string",
+      "description": "Finding accepted."
+    },
+    "accepted_by": {
+      "type": "string",
+      "description": "Executive who accepted."
+    },
+    "rationale": {
+      "type": "string",
+      "description": "Why the risk is accepted."
+    },
+    "expiry_date": {
+      "type": "string",
+      "description": "Date acceptance expires."
+    },
+    "compensating_controls": {
+      "type": "string",
+      "description": "What reduces the risk meanwhile."
+    }
+  },
+  "required": [
+    "acceptance_id",
+    "finding_id",
+    "accepted_by",
+    "rationale",
+    "expiry_date"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,4 @@
+evidence_id,control_id,agent_id,evidence_type,location,collected_date,expiry_date,collector
+EVD-001,AG-02,AGT-001,EV-APPROVAL,grc/APR-2026-114,2026-11-18,2027-11-18,Security and Compliance Review Board
+EVD-002,AG-07,AGT-001,EV-LOG,logs/claims-intake/2026-12,2027-01-01,2027-04-01,Maria Chen
+EVD-003,AG-08,,EV-CONTRACT,contracts/example-model-provider-baa,2026-09-01,2027-09-01,Legal

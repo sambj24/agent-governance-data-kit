@@ -1,0 +1,61 @@
+{
+  "taxonomy": "agent-types",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "AGT-COPILOT",
+      "name": "Copilot assistant",
+      "definition": "Agent that drafts or suggests while a human does the work and owns the output.",
+      "examples": [
+        "Drafts claim records for review"
+      ],
+      "guidance": "Lowest autonomy. Still needs owner, logging, and data boundary rules."
+    },
+    {
+      "id": "AGT-WORKFLOW",
+      "name": "Workflow agent",
+      "definition": "Agent that runs a defined multi-step process with set tools and gates.",
+      "examples": [
+        "Claims intake",
+        "Ticket triage"
+      ],
+      "guidance": "Map every tool and gate. Change control matters most here."
+    },
+    {
+      "id": "AGT-AUTONOMOUS",
+      "name": "Autonomous agent",
+      "definition": "Agent that plans its own steps and acts within a goal and budget.",
+      "examples": [
+        "Research agent with web and code tools"
+      ],
+      "guidance": "Highest review bar. Require kill switch test and tight scopes."
+    },
+    {
+      "id": "AGT-VENDOR",
+      "name": "Vendor embedded agent",
+      "definition": "Agent inside a vendor product that touches your data.",
+      "examples": [
+        "EHR summarization feature"
+      ],
+      "guidance": "Treat as your agent for inventory. BAA and data terms decide."
+    },
+    {
+      "id": "AGT-CHAT",
+      "name": "Member or customer facing chat",
+      "definition": "Agent that talks directly to patients, members, or customers.",
+      "examples": [
+        "Benefits question bot"
+      ],
+      "guidance": "Output review and labeling rules apply. Log every conversation."
+    },
+    {
+      "id": "AGT-OPS",
+      "name": "Operations agent",
+      "definition": "Agent that changes systems, tickets, code, or infrastructure.",
+      "examples": [
+        "Incident triage agent"
+      ],
+      "guidance": "Write access means human gates and recertification every 90 days."
+    }
+  ]
+}

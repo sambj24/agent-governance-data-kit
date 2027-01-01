@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/stakeholder.schema.json",
+  "title": "stakeholder",
+  "type": "object",
+  "properties": {
+    "stakeholder_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "name": {
+      "type": "string",
+      "description": "Person name."
+    },
+    "role": {
+      "type": "string",
+      "description": "Job role."
+    },
+    "unit_id": {
+      "type": "string",
+      "description": "Business unit."
+    },
+    "engagement_role": {
+      "type": "string",
+      "description": "sponsor, owner, reviewer, approver, or informed."
+    },
+    "contact": {
+      "type": "string",
+      "description": "Work email."
+    }
+  },
+  "required": [
+    "stakeholder_id",
+    "name",
+    "role",
+    "engagement_role"
+  ],
+  "additionalProperties": true
+}

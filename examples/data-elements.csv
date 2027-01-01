@@ -1,0 +1,5 @@
+element_id,name,source_id,classification,definition,example_format,agent_access,masking_rule
+DE-001,member_id,SYS-CLAIMS,DC-PII,Member identifier.,MBR-000000,AGT-001 read,Show last 4 in logs
+DE-002,diagnosis_code,SYS-CLAIMS,DC-PHI,ICD code on the claim.,A00.0,AGT-001 read,Never in prompts as example
+DE-003,clinical_note_text,SYS-EHR,DC-PHI,Free text clinical note.,fictional note text,AGT-002 read,Redact before vendor call
+DE-004,ticket_subject,SYS-CRM,DC-INTERNAL,Support ticket subject line.,Question about coverage,AGT-003 read,None

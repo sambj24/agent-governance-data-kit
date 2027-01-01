@@ -1,0 +1,2 @@
+acceptance_id,finding_id,accepted_by,rationale,expiry_date,compensating_controls
+RA-001,FND-003,VP Member Support,"Pilot only, drafts reviewed by staff before send.",2027-03-31,"GATE-EACH on send, weekly sample review"

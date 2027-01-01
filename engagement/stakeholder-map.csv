@@ -1,0 +1,6 @@
+stakeholder_id,name,role,unit_id,engagement_role,contact
+STK-001,Chief Operating Officer,Executive sponsor,,sponsor,
+STK-002,Maria Chen,Revenue Cycle Systems,BU-REV,owner,
+STK-003,Devon Alvarez,Member Support,BU-SUP,owner,
+STK-004,Privacy Officer,Compliance,,approver,
+STK-005,CISO,Security,,reviewer,

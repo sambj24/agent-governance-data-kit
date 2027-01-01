@@ -1,0 +1,52 @@
+{
+  "taxonomy": "finding-severity",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "SEV-CRITICAL",
+      "name": "Critical",
+      "definition": "Active exposure of PHI or uncontrolled write access in production.",
+      "examples": [
+        "Agent submits claims with no gate and no logs"
+      ],
+      "guidance": "Stop or gate the agent now. Fix in days."
+    },
+    {
+      "id": "SEV-HIGH",
+      "name": "High",
+      "definition": "Control missing on a high risk agent.",
+      "examples": [
+        "No owner",
+        "No BAA with PHI at vendor"
+      ],
+      "guidance": "Fix inside the sprint. Risk acceptance needs an executive."
+    },
+    {
+      "id": "SEV-MEDIUM",
+      "name": "Medium",
+      "definition": "Control present but weak or stale.",
+      "examples": [
+        "Recertification 60 days late"
+      ],
+      "guidance": "Fix inside the quarter."
+    },
+    {
+      "id": "SEV-LOW",
+      "name": "Low",
+      "definition": "Documentation or hygiene gap with low direct risk.",
+      "examples": [
+        "Inventory field blank"
+      ],
+      "guidance": "Fix in normal backlog."
+    },
+    {
+      "id": "SEV-INFO",
+      "name": "Informational",
+      "definition": "Observation or improvement idea.",
+      "examples": [
+        "Add sampling report"
+      ],
+      "guidance": "No deadline. Track for trend."
+    }
+  ]
+}

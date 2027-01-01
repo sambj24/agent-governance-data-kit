@@ -1,0 +1,75 @@
+{
+  "taxonomy": "data-classifications",
+  "version": "1.0",
+  "terms": [
+    {
+      "id": "DC-PUBLIC",
+      "name": "Public",
+      "definition": "Approved for release outside the company.",
+      "examples": [
+        "Marketing copy",
+        "Published policy"
+      ],
+      "guidance": "No agent restriction beyond accuracy review."
+    },
+    {
+      "id": "DC-INTERNAL",
+      "name": "Internal",
+      "definition": "Day to day business data. Harm is low if shared inside.",
+      "examples": [
+        "Team rosters",
+        "Internal FAQs"
+      ],
+      "guidance": "Vendor agents need contract terms before access."
+    },
+    {
+      "id": "DC-CONFIDENTIAL",
+      "name": "Confidential",
+      "definition": "Business data that would cause real harm if exposed.",
+      "examples": [
+        "Pricing",
+        "Unreleased financials"
+      ],
+      "guidance": "Named scopes, logging, no training use by vendor."
+    },
+    {
+      "id": "DC-RESTRICTED",
+      "name": "Restricted",
+      "definition": "Highest sensitivity. Access is named person by named person.",
+      "examples": [
+        "Security architecture",
+        "Legal holds"
+      ],
+      "guidance": "Agents get access only with written approval and short recertification."
+    },
+    {
+      "id": "DC-PHI",
+      "name": "PHI",
+      "definition": "Protected health information under HIPAA.",
+      "examples": [
+        "Claim records",
+        "Clinical notes"
+      ],
+      "guidance": "BAA before any vendor touches it. Minimum necessary rule applies."
+    },
+    {
+      "id": "DC-PII",
+      "name": "PII",
+      "definition": "Personal data that identifies a person.",
+      "examples": [
+        "Member name plus ID",
+        "Email addresses"
+      ],
+      "guidance": "State purpose and retention. Mask in logs where you can."
+    },
+    {
+      "id": "DC-PCI",
+      "name": "PCI",
+      "definition": "Payment card data in scope of PCI DSS.",
+      "examples": [
+        "Card numbers"
+      ],
+      "guidance": "Agents should not see raw card data. Use tokens."
+    }
+  ]
+}

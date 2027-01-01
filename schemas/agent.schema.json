@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/agent.schema.json",
+  "title": "agent",
+  "type": "object",
+  "properties": {
+    "agent_id": {
+      "type": "string",
+      "description": "Stable ID, never reused."
+    },
+    "name": {
+      "type": "string",
+      "description": "Agent name as users know it."
+    },
+    "agent_type": {
+      "type": "string",
+      "description": "Taxonomy ID from agent-types."
+    },
+    "autonomy_level": {
+      "type": "string",
+      "description": "Taxonomy ID from autonomy-levels."
+    },
+    "owner": {
+      "type": "string",
+      "description": "Named accountable person and team."
+    },
+    "business_unit_id": {
+      "type": "string",
+      "description": "Owning unit."
+    },
+    "purpose": {
+      "type": "string",
+      "description": "One or two sentences on the job."
+    },
+    "environment": {
+      "type": "string",
+      "description": "production, pilot, or development."
+    },
+    "risk_tier": {
+      "type": "string",
+      "description": "low, medium, high, or critical."
+    },
+    "human_gate_type": {
+      "type": "string",
+      "description": "Taxonomy ID from human-gate-types."
+    },
+    "logging_enabled": {
+      "type": "boolean",
+      "description": "Audit logging on or off."
+    },
+    "audit_log_retention_days": {
+      "type": "integer",
+      "description": "Days logs are kept."
+    },
+    "approval_record_id": {
+      "type": "string",
+      "description": "Link to approval evidence."
+    },
+    "last_recertified": {
+      "type": "string",
+      "description": "Date of last access recertification."
+    },
+    "kill_switch_tested": {
+      "type": "string",
+      "description": "Date kill switch was last tested."
+    }
+  },
+  "required": [
+    "agent_id",
+    "name",
+    "agent_type",
+    "autonomy_level",
+    "owner",
+    "purpose",
+    "environment",
+    "risk_tier",
+    "human_gate_type",
+    "logging_enabled"
+  ],
+  "additionalProperties": true
+}

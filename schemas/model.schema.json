@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/model.schema.json",
+  "title": "model",
+  "type": "object",
+  "properties": {
+    "model_id": {
+      "type": "string",
+      "description": "Stable ID."
+    },
+    "provider": {
+      "type": "string",
+      "description": "Model provider."
+    },
+    "model_name": {
+      "type": "string",
+      "description": "Model name and version."
+    },
+    "hosting": {
+      "type": "string",
+      "description": "Vendor cloud, private cloud, or on premises."
+    },
+    "baa_signed": {
+      "type": "boolean",
+      "description": "BAA in place before PHI use."
+    },
+    "training_use_allowed": {
+      "type": "boolean",
+      "description": "Whether vendor may train on your data."
+    },
+    "review_date": {
+      "type": "string",
+      "description": "Next vendor review date."
+    }
+  },
+  "required": [
+    "model_id",
+    "provider",
+    "model_name",
+    "baa_signed"
+  ],
+  "additionalProperties": true
+}

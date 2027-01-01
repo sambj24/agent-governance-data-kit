@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-governance-data-kit/organization.schema.json",
+  "title": "organization",
+  "type": "object",
+  "properties": {
+    "org_id": {
+      "type": "string",
+      "description": "Stable ID for the company."
+    },
+    "legal_name": {
+      "type": "string",
+      "description": "Legal entity name."
+    },
+    "industry": {
+      "type": "string",
+      "description": "Primary industry."
+    },
+    "regulations": {
+      "type": "array",
+      "description": "Regulations that apply, such as HIPAA or SOC 2.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "engagement_sponsor": {
+      "type": "string",
+      "description": "Executive sponsor name."
+    }
+  },
+  "required": [
+    "org_id",
+    "legal_name"
+  ],
+  "additionalProperties": true
+}

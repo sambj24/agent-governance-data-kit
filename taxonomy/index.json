@@ -1,0 +1,44 @@
+{
+  "taxonomies": [
+    {
+      "taxonomy": "agent-types",
+      "file": "agent-types.json",
+      "terms": 6
+    },
+    {
+      "taxonomy": "autonomy-levels",
+      "file": "autonomy-levels.json",
+      "terms": 5
+    },
+    {
+      "taxonomy": "data-classifications",
+      "file": "data-classifications.json",
+      "terms": 7
+    },
+    {
+      "taxonomy": "tool-risk-tiers",
+      "file": "tool-risk-tiers.json",
+      "terms": 5
+    },
+    {
+      "taxonomy": "human-gate-types",
+      "file": "human-gate-types.json",
+      "terms": 5
+    },
+    {
+      "taxonomy": "evidence-types",
+      "file": "evidence-types.json",
+      "terms": 8
+    },
+    {
+      "taxonomy": "finding-severity",
+      "file": "finding-severity.json",
+      "terms": 5
+    },
+    {
+      "taxonomy": "control-families",
+      "file": "control-families.json",
+      "terms": 6
+    }
+  ]
+}
